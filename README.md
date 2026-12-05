@@ -1,13 +1,13 @@
 # Home Simulator Project
 
-A home automation and appliance control simulator built for Programming Fundamentals (C++). It lets users view and control simulated household devices—such as lights, fans, and air conditioners—from a central menu or interface.
+A home automation and appliance control simulator built for Programming Fundamentals (C++). It lets users view and control simulated household devices such as lights, fans, and air conditioners from a central menu or interface.
 
 ## Features
 - Monitor the current state (ON/OFF, level, or temperature) of home appliances
 - Toggle or adjust devices such as lights, fans, and air conditioners
 
 ## Project Structure
-- `main.cpp` — Entry point and main simulation loop
+- `main.cpp` Entry point and main simulation loop
 
 
 ## How to Run
