@@ -5,11 +5,10 @@ A home automation and appliance control simulator built for Programming Fundamen
 ## Features
 - Monitor the current state (ON/OFF, level, or temperature) of home appliances
 - Toggle or adjust devices such as lights, fans, and air conditioners
-- [Add one or two specific features you implemented, e.g., Input validation / Room selection / Summary report]
 
 ## Project Structure
 - `main.cpp` — Entry point and main simulation loop
-- `[Add any additional .cpp or .h filenames]`
+
 
 ## How to Run
 1. Open the project solution (`.sln`) in Visual Studio.
